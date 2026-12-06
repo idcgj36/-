@@ -135,6 +135,11 @@ return {
             ImageRectPosition = Vector2.new(192, 191),
             ImageRectSize = Vector2.new(32, 32),
         },
+        ["Sound"] = {
+            Image = 3,
+            ImageRectPosition = Vector2.new(96, 32),
+            ImageRectSize = Vector2.new(32, 32),
+        },
         ["Folder"] = {
             Image = 2,
             ImageRectPosition = Vector2.new(64, 32),
