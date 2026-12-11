@@ -1,127 +1,127 @@
 return {
     Texture = {
-        ["1"] = "rbxassetid://100366816713121", 
+        ["1"] = "rbxassetid://132487849658676", 
         ["2"] = "rbxassetid://112496248356694",
         ["3"] = "rbxassetid://130405952641264",
     },
     Icons = {
         ["ScreenGui"] = {
-        	Image = 2,
+            Image = 2,
             ImageRectPosition = Vector2.new(160, 288),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["Frame"] = {
-        	Image = 2,
+            Image = 2,
             ImageRectOffset = Vector2.new(128, 32),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["ScrollingFrame"] = {
-        	Image = 2,
+            Image = 2,
             ImageRectPosition = Vector2.new(224, 288),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["VideoFrame"] = {
-        	Image = 3,
+            Image = 3,
             ImageRectPosition = Vector2.new(256, 257),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["ViewportFrame"] = {
-        	Image = 3,
+            Image = 3,
             ImageRectPosition = Vector2.new(0, 288),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["TextButton"] = {
-        	Image = 3,
+            Image = 3,
             ImageRectPosition = Vector2.new(256, 128),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["TextLabel"] = {
-        	Image = 3,
+            Image = 3,
             ImageRectPosition = Vector2.new(63, 160),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["TextBox"] = {
-        	Image = 3,
+            Image = 3,
             ImageRectPosition = Vector2.new(192, 128),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["ImageButton"] = {
-        	Image = 2,
+            Image = 2,
             ImageRectPosition = Vector2.new(224, 64),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["ImageLabel"] = {
-        	Image = 2,
+            Image = 2,
             ImageRectPosition = Vector2.new(288, 64),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["CanvasGroup"] = {
-        	Image = 1,
+            Image = 1,
             ImageRectPosition = Vector2.new(192, 192),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["UICorner"] = {
-        	Image = 3,
+            Image = 3,
             ImageRectPosition = Vector2.new(127, 191),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["UIStroke"] = {
-        	Image = 3,
+            Image = 3,
             ImageRectPosition = Vector2.new(128, 224),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["UIShadow"] = {
-        	Image = 2,
-            ImageRectPosition = Vector2.new(0, 224),
-            ImageRectSize = Vector2.new(32, 32),
+            Image = 1,
+            ImageRectPosition = Vector2.new(288, 288).
+            ImageRectSize = Vector2.new(32, 32)
         },
         ["UIScale"] = {
-        	Image = 3,
+            Image = 3,
             ImageRectPosition = Vector2.new(64, 224),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["UIGradient"] = {
-        	Image = 3,
+            Image = 3,
             ImageRectPosition = Vector2.new(224, 192),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["UIDragDetector"] = {
-        	Image = 3,
+            Image = 3,
             ImageRectPosition = Vector2.new(160, 191),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["UIPadding"] = {
-        	Image = 3,
+            Image = 3,
             ImageRectPosition = Vector2.new(0, 224),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["UIPageLayout"] = {
-        	Image = 3,
+            Image = 3,
             ImageRectPosition = Vector2.new(32, 224),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["UIGridLayout"] = {
-        	Image = 3,
+            Image = 3,
             ImageRectPosition = Vector2.new(256, 192),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["UIListLayout"] = {
-        	Image = 3,
+            Image = 3,
             ImageRectPosition = Vector2.new(288, 192),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["UISizeConstraint"] = {
-        	Image = 3,
+            Image = 3,
             ImageRectPosition = Vector2.new(96, 224),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["UITextSizeConstraint"] = {
-        	Image = 3,
+            Image = 3,
             ImageRectPosition = Vector2.new(192, 224),
             ImageRectSize = Vector2.new(32, 32),
         },
         ["UIAspectRatioConstraint"] = {
-        	Image = 3,
+            Image = 3,
             ImageRectPosition = Vector2.new(96, 193),
             ImageRectSize = Vector2.new(32, 32),
         },
@@ -153,6 +153,17 @@ return {
         ["LocalScript"] = {
             Image = 2,
             ImageRectPosition = Vector2.new(96, 128),
+            ImageRectSize = Vector2.new(32, 32),
+        },
+        ["BlurEffect"] = {
+            Image = 1,
+            ImageRectPosition = Vector2.new(0, 160),
+            ImageRectSize = Vector2.new(32, 32),
+        },
+        
+        ["None"] = {
+            Image = 2,
+            ImageRectPosition = Vector2.new(0, 224),
             ImageRectSize = Vector2.new(32, 32),
         },
     },
