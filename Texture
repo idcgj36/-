@@ -72,7 +72,7 @@ return {
         },
         ["UIShadow"] = {
             Image = 1,
-            ImageRectPosition = Vector2.new(288, 288),
+            ImageRectPosition = Vector2.new(288, 288).
             ImageRectSize = Vector2.new(32, 32)
         },
         ["UIScale"] = {
@@ -158,6 +158,17 @@ return {
         ["BlurEffect"] = {
             Image = 1,
             ImageRectPosition = Vector2.new(0, 160),
+            ImageRectSize = Vector2.new(32, 32),
+        },
+        ["Path2D"] = {
+            Image = 2,
+            ImageRectPosition = Vector2.new(128, 192),
+            ImageRectSize = Vector2.new(32, 32),
+        },
+
+        ["CoreGui"] = {
+            Image = 1,
+            ImageRectPosition = Vector2.new(288, 256),
             ImageRectSize = Vector2.new(32, 32),
         },
         
